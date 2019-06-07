@@ -66,3 +66,10 @@ export class AppComponent {
   }
 }
 ```
+
+## More Topics
+
+* [Defining Transliterate Rules](https://github.com/DagonMetric/ng-translit/wiki/Defining-Transliterate-Rules)
+* [Configuring TranslitModule](https://github.com/DagonMetric/ng-translit/wiki/TranslitModule)
+* [Exploring TranslitService API](https://github.com/DagonMetric/ng-translit/wiki/TranslitService)
+* [Configuring HttpTranslitRuleLoaderModule](https://github.com/DagonMetric/ng-translit/wiki/HttpTranslitRuleLoaderModule)
